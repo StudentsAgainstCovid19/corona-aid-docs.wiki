@@ -18,3 +18,6 @@ Der Passwort für den Datenbankbenutzer.
 
 **ACHTUNG:** diese Einstellung wurde **nicht** mit dem MySQL Authentication Plugin `sha256_password` getestet.
 Alle Tests beschränkten sich auf normale Passwörter und dem Authentication Plugin `mysql_native_password`!
+
+## TZ
+Über diese Variable lässt sich die Zeitzone innerhalb des Docker-Containers konfigurieren. Dies ist sehr wichtig, da viele Datumselemente im Front-End von der API bezogen werden.
