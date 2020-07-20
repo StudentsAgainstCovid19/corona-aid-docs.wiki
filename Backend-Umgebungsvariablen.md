@@ -21,3 +21,5 @@ Alle Tests beschränkten sich auf normale Passwörter und dem Authentication Plu
 
 ## TZ
 Über diese Variable lässt sich die Zeitzone innerhalb des Docker-Containers konfigurieren. Dies ist sehr wichtig, da viele Datumselemente im Front-End von der API bezogen werden.
+
+Beispiel: `Europe/Berlin`
