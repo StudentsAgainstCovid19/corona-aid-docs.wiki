@@ -85,6 +85,6 @@ Für eine Verwendung unter Windows empfehlen wir [XAMPP](https://www.apachefrien
 
 Nach der Installation kann über das XAMPP Control Panel der Port geändert werden (Control Panel -> Konfig Button in der Zeile vom Modul 'Apache' -> Apache (httpd.conf) -> Port unter dem Eintrag `Listen` auf einen der obrigen Ports abändern).
 
-Anschließend kann der vorher geklonte Ordner in das Verzeichnis `C:\xampp\htdocs` kopiert werden, wenn bei der Installation kein anderer Pfad spezifiziert wurde.
+Anschließend kann der Inhalt des Orders `src` aus dem Ordner der vorher geklonten Repository (git clone Schritt) in das Verzeichnis `C:\xampp\htdocs\corona-aid` kopiert werden, wenn bei der Installation kein anderer Pfad spezifiziert wurde.
 
-Über einen Internetbrowser kann nun das Front-End unter `http://localhost:63343` oder `http://localhost:63342` erreicht werden.
+Über einen Internetbrowser kann nun das Front-End unter `http://localhost:63343/corona-aid/` oder `http://localhost:63342/corona-aid/` erreicht werden.
