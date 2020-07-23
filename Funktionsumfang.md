@@ -10,7 +10,7 @@
 </p>
 
 <img src="https://user-images.githubusercontent.com/37160523/88298480-83e97d00-cd01-11ea-8e51-005ee5cf5012.jpg" align="left" width="350" /> 
-<p>Der Fortschrittsbalken in der oberen rechten Ecke zeigt pro Tag an, wie viel Patienten bereits durch alle MitarbeiterInnen des Gesundheitsamts kontaktiert wurden.</p>
+<p>Der Fortschrittsbalken in der oberen rechten Ecke zeigt pro Tag an, wie viele Patienten bereits durch alle MitarbeiterInnen des Gesundheitsamts kontaktiert wurden.</p>
 
 <br>
 
@@ -60,7 +60,7 @@ Die Prioritäten werden nicht nur in der Karte abgebildet: in der Anrufliste am 
 
 # Patientenansicht
 <img src="https://user-images.githubusercontent.com/37160523/88293216-002c9200-ccfb-11ea-965f-5a1d64a85dc6.gif" width="250" align="right">
-Nach Klick auf einen Patienten in der Karte oder der Anrufliste öffnet sich rechts die sog. Patientenansicht. Hier werden alle Daten zu einem Patienten detailliert angezeigt und können während eines Telefonats eingetragen bzw. aktualisiert werden. Dazu zählen:
+Nach einem Klick auf einen Patienten in der Karte oder der Anrufliste öffnet sich rechts die sog. Patientenansicht. Hier werden alle Daten zu einem Patienten detailliert angezeigt und können während eines Telefonats eingetragen bzw. aktualisiert werden. Dazu zählen:
 
 - Kontaktdaten
    - Vor- und Nachname
@@ -94,11 +94,11 @@ Ein Patient kann zeitgleich immer nur von einem/einer MitarbeiterIn bearbeitet w
 ---
 
 # Testdaten
-Das [Demo-System](https://www.corona-aid-ka.de) basiert momentan noch auf selbstgenerierten Testdaten, um die Funktionsfähigkeit dieses "Proof of Concept" zu bestätigen. Zukünftig könnte die Anwendung jedoch an Schnittstellen entsprechender Gesundheitsämter angebunden werden.
+Das [Demo-System](https://www.corona-aid-ka.de) basiert momentan noch auf selbstgenerierten Testdaten, um die Funktionsfähigkeit dieses "Proof of Concept" zu bestätigen. Zukünftig könnte die Anwendung jedoch an Schnittstellen entsprechender Gesundheitsämter angebunden werden. Das Program, mit dem die Testdatn in unsere Datenbank importiert wurden ist [ebenfalls auf GitHub veröffentlicht](https://github.com/StudentsAgainstCovid19/corona-aid-data-import).
 
 # Konfigurierbarkeit
 <img src="https://user-images.githubusercontent.com/37160523/88298881-ff4b2e80-cd01-11ea-8839-8eab371077ec.jpg" width="200" align="left">
-Das Projekt ist in zahlreicher Hinsicht individuell anpassbar. So kann z.B. der standardmäßige angezeigt Ort durch Geokoordinaten verändert werden. Auch die Skalierung der Kreise auf der Karte ist einstellbar und auch wie lange es dauert, bis die Daten in der Anwendung neu aktualisiert werden.
+Das Projekt ist in zahlreicher Hinsicht individuell anpassbar. So kann z.B. der standardmäßige angezeigt Ort durch Geo-Koordinaten verändert werden. Auch die Skalierung der Kreise auf der Karte ist einstellbar und auch wie lange es dauert, bis die Daten in der Anwendung neu aktualisiert werden.
 
 <br>
 <br>
@@ -112,6 +112,6 @@ Das Projekt ist in zahlreicher Hinsicht individuell anpassbar. So kann z.B. der 
 # Hilfemenü & Barrierefreiheit
 <img src="https://user-images.githubusercontent.com/37160523/88293632-8b0d8c80-ccfb-11ea-8afc-e35cb79331ba.gif" width="500" align="left">
 
-Bei Fragen zur Anwendung ist zunächst das eingebaute Hilfsmenü (siehe untere Leiste) zurate zu ziehen. Dieses umfasst zahlreiche Erläuterungen, z.B. auch zur Bedeutung der Farben oder zur Prioritätsberechnung. Hover-Elemente unterstützen die Endanwender zusätzlich.
+Bei Fragen zur Anwendung ist zunächst das eingebaute Hilfsmenü (siehe untere Leiste) zurate zu ziehen. Dieses umfasst zahlreiche Erläuterungen, z.B. auch zur Bedeutung der Farben oder zur Prioritätsberechnung. Hover-Elemente unterstützen die Endanwender zusätzlich bei seinen Aufgaben.
 
-Beim Design wurde zudem darauf geachtet, die Website möglichst barrierefrei zu gestalten. Die Farben sind sehr kontrastreich und alle wichtigen Elemente können von Bildschirmlesegeräten erfasst werden.
+Beim Design wurde zudem darauf geachtet, die Website möglichst barrierefrei zu gestalten. Die Farben sind sehr kontrastreich gewählt und alle wichtigen Elemente können von Bildschirmlesegeräten erfasst werden.
