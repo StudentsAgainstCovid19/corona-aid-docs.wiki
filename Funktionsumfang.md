@@ -1,14 +1,19 @@
 # Kartenansicht
-<img src="https://user-images.githubusercontent.com/37160523/88296184-a62dcb80-ccfe-11ea-98b9-5f4c3ca057ff.jpg" width="350" align="left">
+<img src="https://user-images.githubusercontent.com/37160523/88296184-a62dcb80-ccfe-11ea-98b9-5f4c3ca057ff.jpg" width="500" align="left">
 <p>Die Kartenansicht ist der zentrale Bestandteil der Anwendung und deshalb stets zu sehen. Sie stellt alle mit dem SARS-CoV-2 infizierte Menschen in Karlsruhe als Kreise dar, wobei nahe beieinander liegende Kreise beim Herauszoomen zusammengefasst werden. So wird bei jeder Detailstufe der Karte die Übersicht gewährleistet.</p>
 
 <p>Mithilfe der Funktion "Zeige Stadtteile" kann eine Übersicht geöffnet werden, die die Patienten je Stadtteil anzeigt. Dadurch ist einfach zu erkennen, ob und wo es "Corona-Hotspots" gibt.</p>
-<p>Klickt man auf einen der größeren Kreise, öffnet sich rechts eine Leiste, die die von diesem Kreis zusammengefassten Patienten anzeigt.</p>
+
 <p float="left">
   <img src="https://user-images.githubusercontent.com/37160523/88293108-d7a49800-ccfa-11ea-8db8-7db2e34cc466.gif" width="600" />
   <img src="https://user-images.githubusercontent.com/37160523/88296033-7a124a80-ccfe-11ea-99dd-64494ae1dfb1.gif" width="600" /> 
 </p>
 
+<p>Klickt man auf einen der größeren Kreise, öffnet sich rechts eine Leiste, die die von diesem Kreis zusammengefassten Patienten anzeigt.</p>
+<img src="https://user-images.githubusercontent.com/37160523/88293664-9a8cd580-ccfb-11ea-9375-8492065ceb08.gif"  align="right" width="300" /> 
+
+![Fortschrittsbalken](https://user-images.githubusercontent.com/37160523/88298480-83e97d00-cd01-11ea-8e51-005ee5cf5012.jpg)
+Der Fortschrittsbalken in der oberen rechten Ecke zeigt pro Tag an, wie viel Patienten bereits durch alle MitarbeiterInnen des Gesundheitsamts kontaktiert wurden.
 
 # Prioritäten
 Die einzelnen Punkte der Karte sind in verschiedenen Farben dargestellt, die die Priorität der Patienten bzw. deren Kontaktstatus (heute bereits kontaktiert, fehlgeschlagener Kontaktversuch, muss noch kontaktiert werden) anzeigen. Die Priorität gibt an, welche Patienten am dringendsten vom Gesundheitsamt kontaktiert werden müssen. Diese Priorisierung ist notwendig, weil z.B. durch hohe Auslastung der Ämter nicht immer täglich alle Patienten bearbeitet werden können.
@@ -69,11 +74,6 @@ Ein Patient kann zeitgleich immer nur von einem/einer MitarbeiterIn bearbeitet w
 <br>
 <br>
 <br>
-
-# Fortschrittsbalken
-![Fortschrittsbalken](https://user-images.githubusercontent.com/37160523/88298480-83e97d00-cd01-11ea-8e51-005ee5cf5012.jpg)
-
-Der Fortschrittsbalken in der oberen rechten Ecke zeigt pro Tag an, wie viel Patienten bereits durch alle MitarbeiterInnen des Gesundheitsamts kontaktiert wurden.
 
 ---
 
