@@ -1,0 +1,1 @@
+![Corona_Aid_Logo_small_changes](https://user-images.githubusercontent.com/37160523/88299442-a6c86100-cd02-11ea-8a3a-5151f9286962.jpg)
