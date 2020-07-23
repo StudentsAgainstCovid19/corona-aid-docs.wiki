@@ -4,6 +4,6 @@
 * [Startseite](home)
 * [Funktionsumfang](Funktionsumfang)
 
-## Technical information
+## Technische Informationen
 * [Installation](Installation)
 * [Umgebungsvariablen](Backend-Umgebungsvariablen)
