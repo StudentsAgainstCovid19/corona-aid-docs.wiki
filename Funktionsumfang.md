@@ -5,8 +5,8 @@
 <p>Mithilfe der Funktion "Zeige Stadtteile" kann eine Übersicht geöffnet werden, die die Patienten je Stadtteil anzeigt. Dadurch ist einfach zu erkennen, ob und wo es "Corona-Hotspots" gibt.</p>
 
 <p float="left">
-  <img src="https://user-images.githubusercontent.com/37160523/88293108-d7a49800-ccfa-11ea-8db8-7db2e34cc466.gif" width="600" />
-  <img src="https://user-images.githubusercontent.com/37160523/88296033-7a124a80-ccfe-11ea-99dd-64494ae1dfb1.gif" width="600" /> 
+  <img src="https://user-images.githubusercontent.com/37160523/88304425-8ac7be00-cd08-11ea-9724-75ade33a3030.gif" width="600" />
+  <img src="https://user-images.githubusercontent.com/37160523/88304039-05dca480-cd08-11ea-8dd0-862dcb75d28e.gif" width="600" /> 
 </p>
 
 <img src="https://user-images.githubusercontent.com/37160523/88298480-83e97d00-cd01-11ea-8e51-005ee5cf5012.jpg" align="left" width="350" /> 
