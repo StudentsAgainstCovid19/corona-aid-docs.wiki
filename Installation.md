@@ -25,7 +25,25 @@ docker run -p <PORT>:8080 --name sac19_backend -e "SAC19_MYSQL_HOST=<HOST>" -e "
 ```
 
 ### Ohne Docker
-POM.xml Anpassungen nötig. (Kümmere ich mich schon drum)
+#### Voraussetzungen
+
+* Kotlin Compiler (Version 1.3.72 oder höher)
+* Maven
+
+Bevor das Projekt kompiliert werden kann, muss die Repository geklont werden.
+
+```bash
+git clone https://github.com/StudentsAgainstCovid19/corona-aid/
+```
+
+Anschließend mit einem Terminal in den heruntergeladenen Ordner gehen.
+
+```bash
+mvn package -DskipTests
+```
+
+Eine ausführbare `jar` Datei befindet sich nun im Ordner `./target`. Die Datei selbst trägt standartmäßig den Namen `api.jar`
+Diese Datei kann nun auf jeden beliebigen Host deployed werden
 
 ## Front-End
 ### Voraussetzungen
