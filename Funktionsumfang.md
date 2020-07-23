@@ -1,5 +1,5 @@
 # Kartenansicht
-<img src="https://user-images.githubusercontent.com/37160523/88296184-a62dcb80-ccfe-11ea-98b9-5f4c3ca057ff.jpg" width="500" align="left"/>
+<img src="https://user-images.githubusercontent.com/37160523/88296184-a62dcb80-ccfe-11ea-98b9-5f4c3ca057ff.jpg" width="400" align="left"/>
 <p>Die Kartenansicht ist der zentrale Bestandteil der Anwendung und deshalb stets zu sehen. Sie stellt alle mit dem SARS-CoV-2 infizierte Menschen in Karlsruhe als Kreise dar. Nahe beieinander liegende Kreise werden beim Herauszoomen zusammengefasst. So wird bei jeder Detailstufe der Karte die Übersicht gewährleistet.</p>
 
 <p>Mithilfe der Funktion "Zeige Stadtteile" kann eine Übersicht geöffnet werden, die die Patienten je Stadtteil anzeigt. Dadurch ist einfach zu erkennen, ob und wo es "Corona-Hotspots" gibt.</p>
