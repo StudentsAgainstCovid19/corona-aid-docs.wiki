@@ -1,7 +1,7 @@
 ![Corona Aid Logo](https://user-images.githubusercontent.com/37160523/84581280-fc464f80-addf-11ea-93a9-fb5daec67018.jpg)
 
 # Was ist Corona Aid?
-Corona Aid ist ein Projekt von fünf Studenten der Dualen Hochschule Baden-Württemberg (DHBW) in Karlsruhe (Deutschland). Während unseres zweiten Semesters bekamen wir im Fach *Web Engineering* die Aufgabe, eine Kartenanwendung ohne Verwendung von größeren Frameworks zu programmieren. Trotz einiger Hürden hat dies erstaunlich gut funktioniert.
+Corona Aid ist ein Projekt von sechs Studenten der Dualen Hochschule Baden-Württemberg (DHBW) in Karlsruhe (Deutschland). Während unseres zweiten Semesters bekamen wir im Fach *Web Engineering* die Aufgabe, eine Kartenanwendung ohne Verwendung von größeren Frameworks zu programmieren. Trotz einiger Hürden hat dies erstaunlich gut funktioniert.
 
 Im Projekt wurden lediglich verwendet:
 
