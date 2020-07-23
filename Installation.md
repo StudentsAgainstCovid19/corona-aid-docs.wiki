@@ -36,7 +36,7 @@ Bevor das Projekt kompiliert werden kann, muss die Repository geklont werden.
 git clone https://github.com/StudentsAgainstCovid19/corona-aid/
 ```
 
-Anschließend mit einem Terminal in den heruntergeladenen Ordner gehen.
+Anschließend mit einem Terminal in den heruntergeladenen Ordner navigieren und folgenden Befehl ausführen:
 
 ```bash
 mvn package -DskipTests
