@@ -94,7 +94,7 @@ Ein Patient kann zeitgleich immer nur von einem/einer MitarbeiterIn bearbeitet w
 ---
 
 # Testdaten
-Das [Demo-System](https://www.corona-aid-ka.de) basiert momentan noch auf selbstgenerierten Testdaten, um die Funktionsfähigkeit dieses "Proof of Concept" zu bestätigen. Zukünftig könnte die Anwendung jedoch an Schnittstellen entsprechender Gesundheitsämter angebunden werden. Das Program, mit dem die Testdatn in unsere Datenbank importiert wurden ist [ebenfalls auf GitHub veröffentlicht](https://github.com/StudentsAgainstCovid19/corona-aid-data-import).
+Das [Demo-System](https://www.corona-aid-ka.de) basiert momentan noch auf selbstgenerierten Testdaten, um die Funktionsfähigkeit dieses "Proof of Concept" zu bestätigen. Zukünftig könnte die Anwendung jedoch an Schnittstellen entsprechender Gesundheitsämter angebunden werden. Das Programm, mit dem die Testdatn in unsere Datenbank importiert wurden, ist [ebenfalls auf GitHub veröffentlicht](https://github.com/StudentsAgainstCovid19/corona-aid-data-import).
 
 # Konfigurierbarkeit
 <img src="https://user-images.githubusercontent.com/37160523/88298881-ff4b2e80-cd01-11ea-8839-8eab371077ec.jpg" width="200" align="left">
