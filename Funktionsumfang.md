@@ -9,7 +9,7 @@
   <img src="https://user-images.githubusercontent.com/37160523/88304039-05dca480-cd08-11ea-8dd0-862dcb75d28e.gif" width="600" /> 
 </p>
 
-<img src="https://user-images.githubusercontent.com/37160523/88298480-83e97d00-cd01-11ea-8e51-005ee5cf5012.jpg" align="left" width="350" /> 
+<img src="https://user-images.githubusercontent.com/37160523/88319620-b5237680-cd1c-11ea-8218-2feb9e651090.jpg" align="left" width="350" /> 
 <p>Der Fortschrittsbalken in der oberen rechten Ecke zeigt pro Tag an, wie viele Patienten bereits durch alle MitarbeiterInnen des Gesundheitsamts kontaktiert wurden.</p>
 
 <br>
