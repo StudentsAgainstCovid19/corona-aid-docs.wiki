@@ -1,15 +1,18 @@
 # Kartenansicht
-<img src="https://user-images.githubusercontent.com/37160523/88296184-a62dcb80-ccfe-11ea-98b9-5f4c3ca057ff.jpg" width="500" align="left">
-<p>Die Kartenansicht ist der zentrale Bestandteil der Anwendung und deshalb stets zu sehen. Sie stellt alle mit dem SARS-CoV-2 infizierte Menschen in Karlsruhe als Kreise dar, wobei nahe beieinander liegende Kreise beim Herauszoomen zusammengefasst werden. So wird bei jeder Detailstufe der Karte die Übersicht gewährleistet.</p>
+<img src="https://user-images.githubusercontent.com/37160523/88296184-a62dcb80-ccfe-11ea-98b9-5f4c3ca057ff.jpg" align="left" width="500" />
+<p>Die Kartenansicht ist der zentrale Bestandteil der Anwendung und deshalb stets zu sehen. Sie stellt alle mit dem SARS-CoV-2 infizierte Menschen in Karlsruhe als Kreise dar.</p>
 
 <br>
 
+<img src="https://user-images.githubusercontent.com/37160523/88296033-7a124a80-ccfe-11ea-99dd-64494ae1dfb1.gif" align="left" width="600" /> 
+<p>Nahe beieinander liegende Kreise werden beim Herauszoomen zusammengefasst. So wird bei jeder Detailstufe der Karte die Übersicht gewährleistet.</p>
+
+<br>
+
+<img src="https://user-images.githubusercontent.com/37160523/88293108-d7a49800-ccfa-11ea-8db8-7db2e34cc466.gif" align="left" width="600" /> 
 <p>Mithilfe der Funktion "Zeige Stadtteile" kann eine Übersicht geöffnet werden, die die Patienten je Stadtteil anzeigt. Dadurch ist einfach zu erkennen, ob und wo es "Corona-Hotspots" gibt.</p>
 
-<p float="left">
-  <img src="https://user-images.githubusercontent.com/37160523/88293108-d7a49800-ccfa-11ea-8db8-7db2e34cc466.gif" width="600" />
-  <img src="https://user-images.githubusercontent.com/37160523/88296033-7a124a80-ccfe-11ea-99dd-64494ae1dfb1.gif" width="600" /> 
-</p>
+<br>
 
 <img src="https://user-images.githubusercontent.com/37160523/88298480-83e97d00-cd01-11ea-8e51-005ee5cf5012.jpg" align="left" width="350" /> 
 <p>Der Fortschrittsbalken in der oberen rechten Ecke zeigt pro Tag an, wie viel Patienten bereits durch alle MitarbeiterInnen des Gesundheitsamts kontaktiert wurden.</p>
