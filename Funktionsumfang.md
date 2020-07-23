@@ -11,12 +11,16 @@
   <img src="https://user-images.githubusercontent.com/37160523/88296033-7a124a80-ccfe-11ea-99dd-64494ae1dfb1.gif" width="600" /> 
 </p>
 
-<img src="https://user-images.githubusercontent.com/37160523/88298480-83e97d00-cd01-11ea-8e51-005ee5cf5012.jpg" align="left" width="300" /> 
+<img src="https://user-images.githubusercontent.com/37160523/88298480-83e97d00-cd01-11ea-8e51-005ee5cf5012.jpg" align="left" width="350" /> 
 <p>Der Fortschrittsbalken in der oberen rechten Ecke zeigt pro Tag an, wie viel Patienten bereits durch alle MitarbeiterInnen des Gesundheitsamts kontaktiert wurden.</p>
 
-<img src="https://user-images.githubusercontent.com/37160523/88293664-9a8cd580-ccfb-11ea-9375-8492065ceb08.gif" align="right" width="350" /> 
+<br>
+
+<img src="https://user-images.githubusercontent.com/37160523/88293664-9a8cd580-ccfb-11ea-9375-8492065ceb08.gif" align="left" width="350" /> 
 <p>Klickt man auf einen der größeren Kreise, öffnet sich rechts eine Leiste, die die von diesem Kreis zusammengefassten Patienten anzeigt.</p>
 
+<br>
+<br>
 <br>
 <br>
 <br>
