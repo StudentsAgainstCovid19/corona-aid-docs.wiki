@@ -2,6 +2,8 @@
 <img src="https://user-images.githubusercontent.com/37160523/88296184-a62dcb80-ccfe-11ea-98b9-5f4c3ca057ff.jpg" width="500" align="left">
 <p>Die Kartenansicht ist der zentrale Bestandteil der Anwendung und deshalb stets zu sehen. Sie stellt alle mit dem SARS-CoV-2 infizierte Menschen in Karlsruhe als Kreise dar, wobei nahe beieinander liegende Kreise beim Herauszoomen zusammengefasst werden. So wird bei jeder Detailstufe der Karte die Übersicht gewährleistet.</p>
 
+<br>
+
 <p>Mithilfe der Funktion "Zeige Stadtteile" kann eine Übersicht geöffnet werden, die die Patienten je Stadtteil anzeigt. Dadurch ist einfach zu erkennen, ob und wo es "Corona-Hotspots" gibt.</p>
 
 <p float="left">
@@ -9,11 +11,23 @@
   <img src="https://user-images.githubusercontent.com/37160523/88296033-7a124a80-ccfe-11ea-99dd-64494ae1dfb1.gif" width="600" /> 
 </p>
 
-<p>Klickt man auf einen der größeren Kreise, öffnet sich rechts eine Leiste, die die von diesem Kreis zusammengefassten Patienten anzeigt.</p>
-<img src="https://user-images.githubusercontent.com/37160523/88293664-9a8cd580-ccfb-11ea-9375-8492065ceb08.gif"  align="right" width="300" /> 
+<img src="https://user-images.githubusercontent.com/37160523/88298480-83e97d00-cd01-11ea-8e51-005ee5cf5012.jpg" align="left" width="300" /> 
+<p>Der Fortschrittsbalken in der oberen rechten Ecke zeigt pro Tag an, wie viel Patienten bereits durch alle MitarbeiterInnen des Gesundheitsamts kontaktiert wurden.</p>
 
-![Fortschrittsbalken](https://user-images.githubusercontent.com/37160523/88298480-83e97d00-cd01-11ea-8e51-005ee5cf5012.jpg)
-Der Fortschrittsbalken in der oberen rechten Ecke zeigt pro Tag an, wie viel Patienten bereits durch alle MitarbeiterInnen des Gesundheitsamts kontaktiert wurden.
+<img src="https://user-images.githubusercontent.com/37160523/88293664-9a8cd580-ccfb-11ea-9375-8492065ceb08.gif" align="right" width="350" /> 
+<p>Klickt man auf einen der größeren Kreise, öffnet sich rechts eine Leiste, die die von diesem Kreis zusammengefassten Patienten anzeigt.</p>
+
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
 
 # Prioritäten
 Die einzelnen Punkte der Karte sind in verschiedenen Farben dargestellt, die die Priorität der Patienten bzw. deren Kontaktstatus (heute bereits kontaktiert, fehlgeschlagener Kontaktversuch, muss noch kontaktiert werden) anzeigen. Die Priorität gibt an, welche Patienten am dringendsten vom Gesundheitsamt kontaktiert werden müssen. Diese Priorisierung ist notwendig, weil z.B. durch hohe Auslastung der Ämter nicht immer täglich alle Patienten bearbeitet werden können.
@@ -80,7 +94,7 @@ Ein Patient kann zeitgleich immer nur von einem/einer MitarbeiterIn bearbeitet w
 # Testdaten
 Das [Demo-System](https://www.corona-aid-ka.de) basiert momentan noch auf selbstgenerierten Testdaten, um die Funktionsfähigkeit dieses "Proof of Concept" zu bestätigen. Zukünftig könnte die Anwendung jedoch an Schnittstellen entsprechender Gesundheitsämter angebunden werden.
 
-## Konfigurierbarkeit
+# Konfigurierbarkeit
 <img src="https://user-images.githubusercontent.com/37160523/88298881-ff4b2e80-cd01-11ea-8839-8eab371077ec.jpg" width="200" align="left">
 Das Projekt ist in zahlreicher Hinsicht individuell anpassbar. So kann z.B. der standardmäßige angezeigt Ort durch Geokoordinaten verändert werden. Auch die Skalierung der Kreise auf der Karte ist einstellbar und auch wie lange es dauert, bis die Daten in der Anwendung neu aktualisiert werden.
 
